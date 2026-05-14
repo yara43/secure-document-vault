@@ -1,0 +1,991 @@
+{
+  "users": [
+    {
+      "id": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "email": "admin@vault.local",
+      "name": "Admin",
+      "role": "admin",
+      "salt": "$2a$12$9mlEnUr48UwBU/nxGKZV3O",
+      "passwordHash": "$2a$12$9mlEnUr48UwBU/nxGKZV3OEYWViglo1tOLtJkZY/fjwUByeXUjdbC",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "65RV5LBHA6TGPOJJKEWLX2XR5F4223IE",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T21:34:41.801Z"
+    },
+    {
+      "id": "b7a5dc8f-8f30-4c5a-a65a-bc7e4d208757",
+      "email": "manager@vault.local",
+      "name": "Manager",
+      "role": "manager",
+      "salt": "$2a$12$nNWiMzEXPUinqp2KYxJr.u",
+      "passwordHash": "$2a$12$nNWiMzEXPUinqp2KYxJr.uTKYAkSiABN0WP2Td9krJF7ZnyrTOM2e",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "RNZFDVTGASAEKOBURHV2LJE3YT2SIDLT",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T21:34:41.854Z"
+    },
+    {
+      "id": "baad2e33-f383-42ed-99cc-70fd210d69e2",
+      "email": "user@vault.local",
+      "name": "User",
+      "role": "user",
+      "salt": "$2a$12$CsmKnenkx5tqaeGIoNxMge",
+      "passwordHash": "$2a$12$CsmKnenkx5tqaeGIoNxMgezCT5PkRgF6z5c5oQk2Ba5.7OhDAMkrq",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "PENHSLBVR32MRYPNQMXDH3IM6247QA2R",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T21:34:41.910Z"
+    },
+    {
+      "id": "38a6c814-1bf4-45de-9baa-33e62c828b89",
+      "email": "github-demo@vault.local",
+      "name": "GitHub Demo",
+      "role": "user",
+      "salt": "30bed1c5aff7d34290fb3b566081b4bb",
+      "passwordHash": "491698e932f71122df90df41f34a65d3cc2c9f72ff40a6d692e3597de69404618f7a809da447ed046699653bafb8ae0ae107945fd6d294c1e43d032452b18bae",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "HKL6R4DVGZ3TXCXRNP4TAG2NJKYTKXXF",
+      "oauthProvider": "github-demo",
+      "verified": true,
+      "createdAt": "2026-05-13T21:41:28.260Z"
+    },
+    {
+      "id": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "email": "yara68391@gmail.com",
+      "name": "Yara",
+      "role": "admin",
+      "salt": "1cc7e44bac1d2e991ec801c004e79354",
+      "passwordHash": "17b6a36772c4f11847b298510cbfdfc03242cbd437562afb5ec28261c4d02b4c62f6c7eb621f6fcb93a2d7db9bddc5b7e7efd105f775f6fb84fcf5d5e5523b6b",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "GWUT7HO7U345L5LN3ZQ3FNL6B55MQ2LK",
+      "oauthProvider": "github",
+      "verified": true,
+      "createdAt": "2026-05-13T21:42:13.184Z"
+    },
+    {
+      "id": "926a9dab-5719-429f-95fe-232aca1a72a7",
+      "email": "test1778709263336@vault.local",
+      "name": "Test Manager",
+      "role": "manager",
+      "salt": "0a395c616167af51eb8da75fe5cd98cf",
+      "passwordHash": "b7513b772b478765d7e6dfab095d4d719454ec41d06e44768b98dfe37a676e0f72beee5238bdee92ddd0469c5592440d83d8b2eedc8e75c46426d862fbee17b4",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "U6O34GYBSALDEKADT5OFVJ5HLKO25VTY",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T21:54:23.570Z"
+    },
+    {
+      "id": "6efb2391-910c-467b-a6be-29f3cdc7a315",
+      "email": "yara681@gmail.com",
+      "name": "Yara",
+      "role": "manager",
+      "salt": "cbfb2e5f51b680b3b56e830321fe2e73",
+      "passwordHash": "ffd4278569d727fa13ee6d1630ac213b294ae6f927ace12a1b9dbb985e01609b05e9a2a683d9f2f4b06f2ab4106ffad164e1a43fbc2006880fda09fbf30bc82c",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "WPB5ZHP2BBIXS7TTWTGCCXRTYGI2VMPI",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T21:58:29.121Z"
+    },
+    {
+      "id": "ed58ee80-b07f-47cb-bbe8-a0ea1697940d",
+      "email": "google-demo@vault.local",
+      "name": "Google Demo",
+      "role": "user",
+      "salt": "7db844bd09a5320a46230d0a5ef12381",
+      "passwordHash": "c0510c6299d3c821b4cf9bdc5249252c028075e84242c627cacc6da4ddd58af6733b24854eabd0fdb08b3cbfda1e3746f2b6d11fd27ecf35a6ba2192c06919ae",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "QJDBXPIQ7QEUWPTSILBYCN6KU64SZGZY",
+      "oauthProvider": "google-demo",
+      "verified": true,
+      "createdAt": "2026-05-13T21:58:53.841Z"
+    },
+    {
+      "id": "6e27f907-5b99-4a1f-adc7-8f5a8b8f5233",
+      "email": "yara1@gmail.com",
+      "name": "Tarek Mohamed",
+      "role": "admin",
+      "salt": "a396f357f68f504687af9252d36a2766",
+      "passwordHash": "b73b119fdb12d8e07c1960ee64b92a73742f1fc7f1afc54d9882a48b75410c41094097dc15237583da4168ea01ba4574937081e08e64de586687fea6a907aa53",
+      "twoFactorEnabled": true,
+      "twoFactorSecret": "V772E5XPP3SU42V4AOKGUF7HELEXVMGF",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T22:12:18.434Z"
+    },
+    {
+      "id": "7c6b98c5-8757-4641-9b9c-c48403635926",
+      "email": "otp1778711282395@vault.local",
+      "name": "OTP User",
+      "role": "user",
+      "salt": "d00f77f138fd5031550ea8ba8a5827e9",
+      "passwordHash": "74090c6f315fa29a0654c5dd0b31561f556f19cd20e81fcd05de6f6cb6f26883b0d7c2fe6585a198678a6008a21cb5a26b9f6c0ac145cf08af1a03c106e3b606",
+      "twoFactorEnabled": true,
+      "twoFactorSecret": "27IRONCVGQZZZQRNUG3VPEG7YDKHS5RS",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T22:28:02.499Z"
+    },
+    {
+      "id": "6523c890-8d8f-4d5c-ba66-f55b09ab3ef2",
+      "email": "recover1778711692575@vault.local",
+      "name": "Recover User",
+      "role": "user",
+      "salt": "b57072e296f0146279b27b3490e51a7c",
+      "passwordHash": "b5e283073506e3d389e9ad63c337cff1fd99df6b7c32269929e8c689353661b6908d32103e96bbe9e5e5aea9215774b49e2f5dc57fc8fe81bc4e1aafef3250da",
+      "twoFactorEnabled": true,
+      "twoFactorSecret": "OEI2U2NUIGE6W56PRRFYPWOVFQTEPKNC",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T22:34:52.698Z"
+    },
+    {
+      "id": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "email": "yara65@gmail.com",
+      "name": "Yara",
+      "role": "admin",
+      "salt": "d3fffb2c0423cd85ed83f33a860dc280",
+      "passwordHash": "abc5d96af074176107bbd9a416935d801d2b87b0f53299db3ad25a13534957925339cf6296550f3fdbd4d29c464f9bac045a2aeb005013440916636629e873fe",
+      "twoFactorEnabled": true,
+      "twoFactorSecret": "VLFWI4VVFHJHMRCB6OS7FUELVJRUAYAG",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-13T22:57:51.728Z"
+    },
+    {
+      "id": "8a67a7c1-801d-46a1-bcf1-fc2148d3a8a0",
+      "email": "yara41@gmail.com",
+      "name": "Yara",
+      "role": "user",
+      "salt": "338775ef8e0ad662ca528f92cf2dd82e",
+      "passwordHash": "d31a73b5d2dab693ff34c00476b90b70442cb00108cb0747ce928f45d62772115d98612c80ac7724801d4b68cf68fe969b09c1b60c7bb2df7839b5e8c6e51c83",
+      "twoFactorEnabled": true,
+      "twoFactorSecret": "RP6OSRRGSITRR6Z25DLKOG3FP55EGE7G",
+      "oauthProvider": null,
+      "verified": true,
+      "createdAt": "2026-05-14T00:53:10.857Z"
+    },
+    {
+      "id": "12191220-14ba-4032-b7bf-1329b0825b42",
+      "email": "yaratarek387@gmail.com",
+      "name": "yara tarek",
+      "role": "manager",
+      "salt": "$2a$12$sOAT4OH2cyMQQ3LltMIcFO",
+      "passwordHash": "$2a$12$sOAT4OH2cyMQQ3LltMIcFO/agCDNY4X/yup7RNKXvMMZfHMxEvPFW",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "WH5EHDNFDIFOQKCBT7UWEZSFFB3URQ42",
+      "oauthProvider": "google",
+      "verified": true,
+      "createdAt": "2026-05-14T04:06:07.850Z"
+    },
+    {
+      "id": "1f88f9c5-ea94-46f1-a436-5e20b6d69fa2",
+      "email": "mor307448@gmail.com",
+      "name": "mor307448-ship-it",
+      "role": "admin",
+      "salt": "$2a$12$7kTmmG7zNymngHj6a6PTyu",
+      "passwordHash": "$2a$12$7kTmmG7zNymngHj6a6PTyuBL0luXk52itTORm8qa5Xi10LaZUJh56",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "I54ARWTKRZADMCSVNSVG436ZEJNKISX3",
+      "oauthProvider": "github",
+      "verified": true,
+      "createdAt": "2026-05-14T04:08:29.375Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "dfb1c872-3007-41b7-b533-e89d0d728214",
+      "ownerId": "8a67a7c1-801d-46a1-bcf1-fc2148d3a8a0",
+      "ownerName": "Yara",
+      "originalName": "Backup-codes-yara68391.txt",
+      "mimeType": "text/plain",
+      "size": 380,
+      "sha256": "be03ad4e054866fa47097cbb1e204b8d7fee3fb8b502b1826b7c06a67f368225",
+      "signature": "cUWeZVFzP76UWzZlOIP4XRHW+AO1ow9Un9Sq7upGYkJ5Loh9ty/wYb9rQ14hF0Vd5jde5InmumI4IHA6HhWBe5cHAGETXzBl02aZfQANg4PUTfymdiK2Ao7tpHoo8OMXpfWhArUwVFtGqqyCxYrgcDWfzmZc2xcBvuNW2qRI1p5Z//cKwNcqeQkeXA7Ha4KnJytBRboAGd/qs827/4S4/aAi9mV0yw3rcH325NLFWfkE9joYrmDHcF7tQkO+hgs3NdxBbdC1l/n9bNG5Tpup2hSxV5386WSLc2jIhcCoYsMjh/7zX7AfNfmOKj7BJrInVTcAsKtazKEASvY2a6LTSA==",
+      "iv": "2544256053526096fd4a880d",
+      "tag": "d81a46813880bd787164177ec37d8b11",
+      "storagePath": "C:\\Users\\Yara\\Documents\\Codex\\2026-05-14\\final-project-data-integrity-and-authentication\\storage\\encrypted\\dfb1c872-3007-41b7-b533-e89d0d728214.vault",
+      "status": "verified",
+      "reviewedBy": "Yara",
+      "uploadedAt": "2026-05-14T00:54:36.644Z",
+      "signatureAlgorithm": "RSA-SHA256",
+      "signedBy": "Yara",
+      "signedAt": "2026-05-14T03:16:58.357Z"
+    },
+    {
+      "id": "777c52e3-1378-4b45-9b7c-f7ec409d49ca",
+      "ownerId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "ownerName": "Yara",
+      "originalName": "OS Security Lab 02 _1_.pdf",
+      "mimeType": "application/pdf",
+      "size": 933569,
+      "sha256": "4f2ece2497633a0e13300d1528ec5984e5b967d26d6b47135fbbe57482b00940",
+      "signature": "hxZjfTsih2F+adk8wTl9V1z47Ej32pO5LcNNesuPl7tpK25KEhnrZClyvUEr6YxK/B3ADvOiTnFh7mKzEnYFc/1YG2lQo/G7kFdK3iV4UeP0YbO1/ujt10Q2DM1OkJPiDAxm9B0j8h5zpdKlUP/MCQu0pHL1Nad2L/nFY0k0gjQzJX+h8fcm+kGytcAeh4w6skOjQiisSsD+Zv+2dIiJdL6lGJDterYpRoh2VaUwhS/NAR3TF3+8QDnxkFfcoZnwpcWaMyhqvVyhiiSK7jFB2sKEywrtjaz+zp87W62hbAURga5F9D1jCrY8BzhZ8pzE9V7vBEBGxyWP4xDQgNpsrQ==",
+      "iv": "17c9da775c63e689c990f1e2",
+      "tag": "19ae6cbb7e6d6c51db018fc8636a62b1",
+      "storagePath": "C:\\Users\\Yara\\Documents\\Codex\\2026-05-14\\final-project-data-integrity-and-authentication\\storage\\encrypted\\777c52e3-1378-4b45-9b7c-f7ec409d49ca.vault",
+      "status": "verified",
+      "reviewedBy": "Yara",
+      "uploadedAt": "2026-05-14T00:25:05.724Z",
+      "signatureAlgorithm": "RSA-SHA256",
+      "signedBy": "yara tarek",
+      "signedAt": "2026-05-14T04:06:15.490Z"
+    },
+    {
+      "id": "f515726b-0739-4f8f-969c-11c68f08c548",
+      "ownerId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "ownerName": "Yara",
+      "originalName": "Final Project - Data Integrity and Authentication _1_.pdf",
+      "mimeType": "application/pdf",
+      "size": 348493,
+      "sha256": "b9a1cf77deb2c96570a301e997851cfc8df301c26ed1406e211cde9beaedd81d",
+      "signature": "YrQgGbygK5uGTleUwNYQ+BpbxAwO5nockFzu+9/63KQidy3ih4i8YVcsm5nJHif3+RKov249wA8HRJng0sAtUpzToUctbgt0+uDA7ui+gXv6kjhF3hBg6efM7LK06y5Rs8QyRrTI6ZK9W7Uz4mapLtLuPGXAyNgHNVkS6B1EwXh39Z7FmbSI4jYC9BBDAZHGHWLnSVsrRLCWT+PzRBZssj7JO0x451x1SQg+Q9ik3a5xn9Gj5gC2uXRglkN9giuI/D+MXEDx9m9VWnyLFasygeGz0YCDY7iBONWeGrMcYnwQB8Yy6r6umYgziGB1sdkt2v1CQWpkNwo9ggIIK8Y0OQ==",
+      "iv": "ad051c6ff6f44214178e85d5",
+      "tag": "31bcece4ee33ffb2f02bec4fedce9c8f",
+      "storagePath": "C:\\Users\\Yara\\Documents\\Codex\\2026-05-14\\final-project-data-integrity-and-authentication\\storage\\encrypted\\f515726b-0739-4f8f-969c-11c68f08c548.vault",
+      "status": "verified",
+      "reviewedBy": "Yara",
+      "uploadedAt": "2026-05-13T23:37:21.884Z"
+    },
+    {
+      "id": "59235a65-877a-4c4a-a825-d26c3a0b55f0",
+      "ownerId": "6efb2391-910c-467b-a6be-29f3cdc7a315",
+      "ownerName": "Yara",
+      "originalName": "OS Security Lab 03.pdf",
+      "mimeType": "application/pdf",
+      "size": 602631,
+      "sha256": "8c262a31f6a50889a1bdd146726851edc40352d7f1deae083741e37d6a5c492c",
+      "signature": "ZQItimfUdDh6Im+7x7wBbynhzvRSeCS/NGGLb6X8Qlb2vpWvogqIvM2FVOosb+tDtvOWYCSpB30p7hn5k6R2TPU0Q8lppNMzTM5mYFbZCpIRO3nNwvQ5+vnU9i0eI2ifjyYI3zIvw128Wc2APEhs1QmeZ9lsPAFtWZV5NK3ZhCkrY+PXEcclUpLmm+ASfA1CDUkd+eiCFjMHWFnPShJj6XICwOuZJ9q0GxCWUS8pKIxNLRQzXRTAdm4vuZyDDfVgA8+Dmvlv2HHocDxWMP5W36Q9FnlSLjXEt+XfADSX7XOIyw9h60aCD4Bn8fsDgvNAwzm5clrniDaaY27Z6SnMFg==",
+      "iv": "d6b2e6a89ba31810fe06f51a",
+      "tag": "da720689e26a09c3d177cf7fdb6d565c",
+      "storagePath": "C:\\Users\\Yara\\Documents\\Codex\\2026-05-14\\final-project-data-integrity-and-authentication\\storage\\encrypted\\59235a65-877a-4c4a-a825-d26c3a0b55f0.vault",
+      "status": "verified",
+      "reviewedBy": "Yara",
+      "uploadedAt": "2026-05-13T21:59:30.453Z"
+    },
+    {
+      "id": "45a12590-8d80-4d4d-a05e-7ab1323e8ca4",
+      "ownerId": "baad2e33-f383-42ed-99cc-70fd210d69e2",
+      "ownerName": "User",
+      "originalName": "demo.txt",
+      "mimeType": "text/plain",
+      "size": 25,
+      "sha256": "2ce7d28258677443c08dc452ba36b910c91f815cf77a9c21245cd69d1da2814a",
+      "signature": "muRe+h2e9jr6S9xQTLPGeX21TC+yHOm2bF92Q3VS3G367hZS38nVXnENjypkqSkisdxrTUlKW0LyctSHDfiCAq+UmKOPOaB9ITCGuUiPql6kzikYa0ze1sjf7WoRdoXa4EVMda0ns9h2OSEWvZvHp9EV+1Kn+DRiW+Ez9QDhsHRN3vHTZ/9J9CoGwpEnkWG4t6SS+ziG/nDEJKZL6wqA5Dnzutv9g2MLiskUrtBfNHgupn6cWJvRGIPdBRStQ5L9+1VVC5OJ9WfhxDUTghKny2Zt1QknPH5H7hcaRTXsmP17ebzEOEh1qxbm+HHDxb5/L61IJH353Bfw5q0wSIhgtA==",
+      "iv": "af8368c73ee385146b742afa",
+      "tag": "04e425f35ee6145704f58fcb3e971fc8",
+      "storagePath": "C:\\Users\\Yara\\Documents\\Codex\\2026-05-14\\final-project-data-integrity-and-authentication\\storage\\encrypted\\45a12590-8d80-4d4d-a05e-7ab1323e8ca4.vault",
+      "status": "verified",
+      "reviewedBy": "Yara",
+      "uploadedAt": "2026-05-13T21:35:24.018Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "499fce57-695c-4a5f-8975-bff453331368",
+      "userId": "1f88f9c5-ea94-46f1-a436-5e20b6d69fa2",
+      "action": "oauth-register",
+      "details": "Created github OAuth account with admin role",
+      "at": "2026-05-14T04:08:29.376Z"
+    },
+    {
+      "id": "44104309-a951-45d0-b29d-6f932816c035",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T04:07:19.925Z"
+    },
+    {
+      "id": "4dea4248-e6ed-4923-9df2-9702be1e3c23",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T04:06:52.503Z"
+    },
+    {
+      "id": "8cc827b2-ec08-4325-8f65-137fcf687e73",
+      "userId": "12191220-14ba-4032-b7bf-1329b0825b42",
+      "action": "sign",
+      "details": "Re-signed OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-14T04:06:15.490Z"
+    },
+    {
+      "id": "fb572d59-57dd-48c0-9547-7fa6a46d5e50",
+      "userId": "12191220-14ba-4032-b7bf-1329b0825b42",
+      "action": "oauth-register",
+      "details": "Created google OAuth account with manager role",
+      "at": "2026-05-14T04:06:07.850Z"
+    },
+    {
+      "id": "13a4b959-0171-4e00-b3b4-160c3bfa367e",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "delete",
+      "details": "Deleted auto-sign-test.txt",
+      "at": "2026-05-14T03:57:14.081Z"
+    },
+    {
+      "id": "c83c7300-bc3c-4750-abee-f98ff41c3b2d",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "verify",
+      "details": "auto-sign-test.txt: valid",
+      "at": "2026-05-14T03:57:13.720Z"
+    },
+    {
+      "id": "06efab27-a2d1-407a-a521-5a6b94bacaf9",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "upload",
+      "details": "Uploaded and signed auto-sign-test.txt",
+      "at": "2026-05-14T03:57:13.444Z"
+    },
+    {
+      "id": "d6b61ff9-ab9c-4cb4-939b-cd8fabfeea67",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:57:13.059Z"
+    },
+    {
+      "id": "9353bd35-67a5-4d97-bafc-e13a515de846",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "google OAuth login",
+      "at": "2026-05-14T03:41:56.166Z"
+    },
+    {
+      "id": "3055770a-0b6d-4840-8f89-ccb22965b5d9",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "google OAuth login",
+      "at": "2026-05-14T03:29:31.444Z"
+    },
+    {
+      "id": "fd6dd386-77e8-40ff-819b-4f87c9a4872a",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T03:29:08.164Z"
+    },
+    {
+      "id": "ac74d054-1467-47b0-8672-c97e06a84f28",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "review",
+      "details": "verified: OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-14T03:24:03.479Z"
+    },
+    {
+      "id": "0bbcbcf9-70d7-4441-a3e5-b61b311f4903",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "verify",
+      "details": "OS Security Lab 02 _1_.pdf: valid",
+      "at": "2026-05-14T03:23:50.964Z"
+    },
+    {
+      "id": "7708e66f-1817-4348-a1f8-441e508fdde7",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "verify",
+      "details": "OS Security Lab 02 _1_.pdf: valid",
+      "at": "2026-05-14T03:23:43.903Z"
+    },
+    {
+      "id": "2d3ea472-a807-4e44-be01-4b67128c6f87",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "sign",
+      "details": "Signed OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-14T03:23:36.009Z"
+    },
+    {
+      "id": "f0672742-e291-4553-8c93-aa780775dc02",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T03:23:27.103Z"
+    },
+    {
+      "id": "f3dbcfc5-597b-464c-acbd-9ad90f57ba04",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "sign",
+      "details": "Signed OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-14T03:19:47.194Z"
+    },
+    {
+      "id": "2e1249bf-033d-47ea-a452-a548ed8e993b",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "google OAuth login",
+      "at": "2026-05-14T03:17:51.837Z"
+    },
+    {
+      "id": "8b9b88e9-eeef-4815-82fd-d9f3b4c2911a",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "role",
+      "details": "Changed yara68391@gmail.com to admin",
+      "at": "2026-05-14T03:17:16.208Z"
+    },
+    {
+      "id": "45855721-a674-42a5-a81c-72ec49e8aa78",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "role",
+      "details": "Changed admin@vault.local to manager",
+      "at": "2026-05-14T03:17:03.603Z"
+    },
+    {
+      "id": "2c1df3e4-703f-4838-91cd-fb3cc3ae4170",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "sign",
+      "details": "Signed Backup-codes-yara68391.txt",
+      "at": "2026-05-14T03:16:58.357Z"
+    },
+    {
+      "id": "78ebf695-64d7-4ab3-838c-22a754447b53",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "review",
+      "details": "verified: Backup-codes-yara68391.txt",
+      "at": "2026-05-14T03:16:55.672Z"
+    },
+    {
+      "id": "3a0d1750-7312-4a69-bedf-978e86b43b98",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:54.216Z"
+    },
+    {
+      "id": "d6d2f82a-3f08-4951-8245-cc0b1fa7575a",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:53.956Z"
+    },
+    {
+      "id": "d55e1ec0-5599-4417-989d-1fe09456ba44",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:53.573Z"
+    },
+    {
+      "id": "be082b2d-6176-427d-b570-9ae2a73945d0",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:48.403Z"
+    },
+    {
+      "id": "2c4af402-47a7-434b-b4a5-224e239f4eaa",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:48.131Z"
+    },
+    {
+      "id": "73421ca3-5cec-412c-b180-4e63c0ad3c70",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:47.612Z"
+    },
+    {
+      "id": "07afbdc9-6840-4b9b-bbb9-ac5f0f2766f5",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Backup-codes-yara68391.txt: valid",
+      "at": "2026-05-14T03:16:46.277Z"
+    },
+    {
+      "id": "165ad1ca-6fac-4356-9884-0f0a7d221022",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "sign",
+      "details": "Signed Backup-codes-yara68391.txt",
+      "at": "2026-05-14T03:16:41.007Z"
+    },
+    {
+      "id": "56de6c53-ef58-4545-bba1-3d1d6ba7be32",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "sign",
+      "details": "Signed Backup-codes-yara68391.txt",
+      "at": "2026-05-14T03:16:35.187Z"
+    },
+    {
+      "id": "c6407a2c-7e87-4c7b-8791-537397e0cc7b",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:15:41.706Z"
+    },
+    {
+      "id": "75702e02-07d1-48a5-9de4-d1d181c29c29",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "delete",
+      "details": "Deleted sign-verify-test.txt",
+      "at": "2026-05-14T03:14:18.160Z"
+    },
+    {
+      "id": "fa11cfbb-913e-45dd-804a-1e05007eb478",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:14:17.776Z"
+    },
+    {
+      "id": "2bcba1d7-d8b5-4b33-8f49-22c78bb10ec7",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:13:27.475Z"
+    },
+    {
+      "id": "cb26cdfc-7f9b-4e4d-860c-6c3ac06c11a1",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "role",
+      "details": "Changed user@vault.local to user",
+      "at": "2026-05-14T03:12:40.606Z"
+    },
+    {
+      "id": "b90c68ae-97e1-45c6-916f-539f12611318",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "role",
+      "details": "Changed user@vault.local to manager",
+      "at": "2026-05-14T03:12:40.276Z"
+    },
+    {
+      "id": "12661758-67a2-4779-bfd1-ae93a825a336",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:12:39.903Z"
+    },
+    {
+      "id": "a9c7a81c-8e3d-4335-8cf7-980d0411b235",
+      "userId": "b7a5dc8f-8f30-4c5a-a65a-bc7e4d208757",
+      "action": "role",
+      "details": "Changed user@vault.local to user",
+      "at": "2026-05-14T03:12:01.870Z"
+    },
+    {
+      "id": "89c37c6e-8b3c-46c3-9103-fa14e93e9b94",
+      "userId": "b7a5dc8f-8f30-4c5a-a65a-bc7e4d208757",
+      "action": "role",
+      "details": "Changed user@vault.local to manager",
+      "at": "2026-05-14T03:12:01.634Z"
+    },
+    {
+      "id": "fa81a483-1fa4-424e-8e17-08879a7aa773",
+      "userId": "b7a5dc8f-8f30-4c5a-a65a-bc7e4d208757",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:12:01.330Z"
+    },
+    {
+      "id": "ab62b8dc-c19c-4e2d-a9cf-d0b35b8ce67d",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:11:37.559Z"
+    },
+    {
+      "id": "9bc35ffa-4a96-4328-9505-808ace563e62",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "verify",
+      "details": "sign-verify-test.txt: valid",
+      "at": "2026-05-14T03:11:02.739Z"
+    },
+    {
+      "id": "a85a0d55-14a9-4fce-accd-2795fd1541c8",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "sign",
+      "details": "Signed sign-verify-test.txt",
+      "at": "2026-05-14T03:11:02.439Z"
+    },
+    {
+      "id": "7c66ee6b-5b91-4291-9bc7-df9f9527da71",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "upload",
+      "details": "Uploaded sign-verify-test.txt",
+      "at": "2026-05-14T03:11:02.133Z"
+    },
+    {
+      "id": "b53b0bb5-ac5a-4251-b173-85395a8d01b2",
+      "userId": "51657770-6d9f-4423-9351-92e6bf2dcd4c",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T03:11:01.798Z"
+    },
+    {
+      "id": "15248e59-9ec0-4022-a38b-2cfd71d43a44",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T03:01:57.804Z"
+    },
+    {
+      "id": "7280be13-fc05-419c-8d86-d346a4ad24e2",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:59:29.356Z"
+    },
+    {
+      "id": "ed3598d4-ea3a-429d-8523-8dcf48939c75",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:59:23.113Z"
+    },
+    {
+      "id": "f6affff3-d035-46ea-ba74-f42acb39003a",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:59:14.910Z"
+    },
+    {
+      "id": "c105ba65-40a5-45d4-bb27-b58168eb0826",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:57:01.601Z"
+    },
+    {
+      "id": "af6bbcec-868c-4429-bcc1-78f49404451b",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "google OAuth login",
+      "at": "2026-05-14T02:53:57.047Z"
+    },
+    {
+      "id": "f196dce6-d535-4fc2-a920-01fbf9db6c4b",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:50:20.290Z"
+    },
+    {
+      "id": "6219a6f9-ba4f-4b7a-a3ad-ace32e662c22",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T02:50:07.592Z"
+    },
+    {
+      "id": "30ef65a3-ab93-46da-ad75-7ffd98abb612",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T01:07:59.698Z"
+    },
+    {
+      "id": "fc651004-bd77-4d32-83fa-7f93f8bcbb8c",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T01:01:53.102Z"
+    },
+    {
+      "id": "ae49d516-b550-410f-8e2a-adfca6fab632",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T01:00:57.389Z"
+    },
+    {
+      "id": "d7f116b6-5fbb-4a7d-aa41-365904558d10",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T00:56:06.627Z"
+    },
+    {
+      "id": "61c19769-6fef-43b2-b591-14dae6035324",
+      "userId": "8a67a7c1-801d-46a1-bcf1-fc2148d3a8a0",
+      "action": "upload",
+      "details": "Uploaded Backup-codes-yara68391.txt",
+      "at": "2026-05-14T00:54:36.645Z"
+    },
+    {
+      "id": "74513b66-2c92-4a08-96ba-83eca1e03167",
+      "userId": "8a67a7c1-801d-46a1-bcf1-fc2148d3a8a0",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-14T00:53:47.082Z"
+    },
+    {
+      "id": "2aa53714-b356-4bae-8c69-7af581b9cdae",
+      "userId": "8a67a7c1-801d-46a1-bcf1-fc2148d3a8a0",
+      "action": "register",
+      "details": "Created local account",
+      "at": "2026-05-14T00:53:10.857Z"
+    },
+    {
+      "id": "02e4cf01-f67f-4812-803a-00dc90f3c36d",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T00:51:35.620Z"
+    },
+    {
+      "id": "4e4817c6-5e70-4ec7-82f6-6b2cf830e1c9",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "upload",
+      "details": "Uploaded OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-14T00:25:05.725Z"
+    },
+    {
+      "id": "b33e74ae-b945-4bb2-80b3-8976b9769729",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T00:24:49.156Z"
+    },
+    {
+      "id": "4da7b60c-f1a1-4af4-b374-250daf556b67",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T00:24:36.965Z"
+    },
+    {
+      "id": "8fe00736-9a9e-41d2-96fc-57f9db981367",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-14T00:24:33.034Z"
+    },
+    {
+      "id": "5cab6578-216f-4fc7-8892-a8305cf91f38",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication _1_.pdf: valid",
+      "at": "2026-05-13T23:38:45.865Z"
+    },
+    {
+      "id": "141a4010-bd13-49d0-8947-e92242d8cfc8",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication _1_.pdf: valid",
+      "at": "2026-05-13T23:38:45.629Z"
+    },
+    {
+      "id": "def39a85-4783-46a7-9956-cc3be08be87a",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication _1_.pdf: valid",
+      "at": "2026-05-13T23:38:45.260Z"
+    },
+    {
+      "id": "239fc759-b2bd-4688-ba36-8dea693784e0",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "delete",
+      "details": "Deleted OneCare_Premium_Report.pdf",
+      "at": "2026-05-13T23:38:35.171Z"
+    },
+    {
+      "id": "d0a379c3-5136-438f-912e-17e6ba7d3b81",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "OneCare_Premium_Report.pdf: valid",
+      "at": "2026-05-13T23:38:33.406Z"
+    },
+    {
+      "id": "619b6bcb-49c5-4f86-9179-c6e32b445e5f",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "review",
+      "details": "verified: OneCare_Premium_Report.pdf",
+      "at": "2026-05-13T23:38:29.739Z"
+    },
+    {
+      "id": "4b1e14e4-10e9-4f0e-b59a-cd4b3ace24d5",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "OneCare_Premium_Report.pdf: valid",
+      "at": "2026-05-13T23:38:29.003Z"
+    },
+    {
+      "id": "9687ee8a-e8de-4791-b2af-6c8358054239",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "OneCare_Premium_Report.pdf: valid",
+      "at": "2026-05-13T23:38:28.132Z"
+    },
+    {
+      "id": "7f13e9c3-80af-48a5-a00f-1cee822a4d59",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "upload",
+      "details": "Uploaded OneCare_Premium_Report.pdf",
+      "at": "2026-05-13T23:38:06.186Z"
+    },
+    {
+      "id": "5ae8dde7-093f-4924-a77d-68aef77460fb",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication _1_.pdf: valid",
+      "at": "2026-05-13T23:37:49.376Z"
+    },
+    {
+      "id": "28f42dee-d3fe-4255-b8d0-a885312dda17",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication _1_.pdf: valid",
+      "at": "2026-05-13T23:37:34.261Z"
+    },
+    {
+      "id": "b393d81d-200c-49b8-8165-b5121a69c110",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "review",
+      "details": "verified: Final Project - Data Integrity and Authentication _1_.pdf",
+      "at": "2026-05-13T23:37:32.442Z"
+    },
+    {
+      "id": "29928e66-d632-4a30-986c-711a6d555dac",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "upload",
+      "details": "Uploaded Final Project - Data Integrity and Authentication _1_.pdf",
+      "at": "2026-05-13T23:37:21.884Z"
+    },
+    {
+      "id": "12079efc-bb7c-4a37-9fb9-b98915e12218",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "login",
+      "details": "Password login",
+      "at": "2026-05-13T23:36:58.916Z"
+    },
+    {
+      "id": "69c37f57-e4a5-4f80-acee-e86f72f24f7c",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "delete",
+      "details": "Deleted OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-13T23:35:56.487Z"
+    },
+    {
+      "id": "75ed7dd7-5718-4b1a-98fa-54398b6a5c4a",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "verify",
+      "details": "OS Security Lab 02 _1_.pdf: valid",
+      "at": "2026-05-13T23:35:50.226Z"
+    },
+    {
+      "id": "7964392e-35cf-4743-8964-f6cc6e1f7238",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "verify",
+      "details": "OS Security Lab 02 _1_.pdf: valid",
+      "at": "2026-05-13T23:35:49.323Z"
+    },
+    {
+      "id": "9176708f-c9da-49ea-97e8-1687ca6c8881",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "upload",
+      "details": "Uploaded OS Security Lab 02 _1_.pdf",
+      "at": "2026-05-13T23:35:41.518Z"
+    },
+    {
+      "id": "9f412460-71bc-4001-b126-2d82054ae35e",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:35:23.281Z"
+    },
+    {
+      "id": "5b23a1ff-04d4-43c1-9ae4-19affcfa8e40",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:34:18.035Z"
+    },
+    {
+      "id": "a1414821-24dc-4196-99c5-09dbb5f3aded",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:25:59.152Z"
+    },
+    {
+      "id": "eb4206ef-dd47-45b0-83cb-23fc61f6d57c",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:19:26.207Z"
+    },
+    {
+      "id": "00511097-4111-4f2a-b5da-3e32f737fb78",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:11:36.579Z"
+    },
+    {
+      "id": "91cce900-05c6-48b0-a12e-7050231313eb",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:08:10.085Z"
+    },
+    {
+      "id": "6d2fbb9d-95f2-482c-8c15-67d96f2f8d68",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:03:53.821Z"
+    },
+    {
+      "id": "cb0fe887-9fa5-4cfe-a490-3e9e73446cd9",
+      "userId": "b9a6821a-10a2-4c32-98b9-39c0f6f9b8ca",
+      "action": "oauth",
+      "details": "github OAuth login",
+      "at": "2026-05-13T23:01:45.901Z"
+    },
+    {
+      "id": "724b4000-9bd0-40b9-9be1-36cc3dfea597",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "delete",
+      "details": "Deleted Final Project - Data Integrity and Authentication.pdf",
+      "at": "2026-05-13T23:01:29.141Z"
+    },
+    {
+      "id": "cae6943d-fe2c-487f-8f2c-2567543c966b",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication.pdf: valid",
+      "at": "2026-05-13T23:01:17.372Z"
+    },
+    {
+      "id": "819be633-cccd-4321-a6e2-a84f32665063",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "review",
+      "details": "rejected: Final Project - Data Integrity and Authentication.pdf",
+      "at": "2026-05-13T23:01:10.938Z"
+    },
+    {
+      "id": "7b98e1b0-f48c-406c-953d-522f6812f74f",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "verify",
+      "details": "Final Project - Data Integrity and Authentication.pdf: valid",
+      "at": "2026-05-13T23:01:08.375Z"
+    },
+    {
+      "id": "7ca8f777-0162-4c68-a4c7-91baca495327",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "upload",
+      "details": "Uploaded Final Project - Data Integrity and Authentication.pdf",
+      "at": "2026-05-13T23:00:50.307Z"
+    },
+    {
+      "id": "525cc9a2-33fd-4a28-81f2-cd39f8ffef34",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "delete",
+      "details": "Deleted OS Security Lab 01 _1_.pdf",
+      "at": "2026-05-13T23:00:08.860Z"
+    },
+    {
+      "id": "702bd8af-d0e4-4dfe-a822-35d6e3d31cff",
+      "userId": "6e3b2a50-536c-4072-ac42-81b7ce9deb6a",
+      "action": "role",
+      "details": "Changed manager@vault.local to admin",
+      "at": "2026-05-13T22:59:47.296Z"
+    }
+  ],
+  "signingPrivateKey": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCvS3LNgBnlpDVt\nvgECzmJ9ddw++pWo4MpKpo78oTEs0iss5AFJdOA+sOiJ3HRC2xVGvo3vSeqoBFsF\nSU4/F3VgmwJ6XTL3dy/reAUci4tRdixzu2F8TJGD7h6loviNca7XJ/IIZdYglne7\nb/2gZT7QNLE9rXz9fRD/n1rJdFtYM915NH5cljMcrSok4yhf2uTLCR6+phTTWBL7\nHdGmbIQq9p0QTVmMSNMTZ+khMdh3xDkLFDsJ864Xc338sU6Gm2Gh/XuMnQFfLtg8\nh0ccs4IggH24Qs75Q+kGXyYAHuqLdS+4Bv1iXuESLyCwZQ7maRjjF8+x1Dww5Go6\nz5jlZtCDAgMBAAECggEANZ0paUIHaa2+K6kD7SRLilzcdqS01nieVpO3wvvYKwHC\n89FutVVaasI39UZohrQ0PzVz+t6MN0RRxH2lwXU+0MPIT72mo3qgPPAx/AeQHmO6\n99C1YcuXbBcN55I/XB+LnsHYbIodIk1zJHB9zat5uTuMhDVGN8+jPdOy9E+yynhc\n6O0U5WK2AUwGp3/f6Jk5iUMKoRJAHK9EYb26La/kijBzhYDs38GsYhOLExptyiS/\nRGDQJl29WhtD/u3gJc0OxmXo5ZazyHk0FWPXWSzuwtjilBzK4nfIMHtIiOwHV6t/\nTXozxy/VZ8CiKM6l7XvEq0n8RLg0jF6YQ3R6bjU3XQKBgQDXIcBug72k4uWHdd8J\n4cTReacL6u4QMDYVya4hebW6YFandTkz1EvuHRlB53SDY9kTAg0uikb6oRwUuaFE\n10qVxbJd2ogh+Vj3FpmCnTK7DPGbk8pKp9plkRH+nak0Et4PMtpjs/igjNJTkMDB\nvOIhd3gp7rHkD8c50NvsCds6NQKBgQDQmFiMPH6tTIJK9JA5fFDPbKFaC9ucNG/G\nBQ9drX7QWuSL5wADtkhB+XGP+rl7qo1x0fsh8J8b+V64uwwDiHY6lzjrSuewPInp\n00QC0rta9hyDyTnQl8z1Gk+Cju39/uriKCpEKGLCASnRd3l0xYeT29oYjpeaZm+0\nYctK/jL21wKBgH70YQ4W2ox6hb9p1OSNAkwoAWdsDW8qNFCpQwRoQdEp1xldeRNX\n/jMXovcccsqy2sB33nWPjpGLD/o/DaeFcXNvRnJSazG5Z0HxaUgGIpD184K/NYrX\nAXAcq0TZn6emVrsbZHugEmIUmG5OJyJtp/jd+uCsBviyQvygf5gMvP3dAoGARUwX\nPp9qRhBAyL3um+pcvkwMXmnKD16sM1DDBg/5LSbE/mVDb/hCkQhZXcehjx/d1Y44\nq9HQSe7SNPSOzS2seVJ7qk88ISQ7fN6enYF8lH9mgbF773w+rr6K44iwL81cIr3N\nLM9t352bUucqBk0I+Wn0TmwwmS6mtXo3mzZPoAkCgYBwO1PsxjGXwcgQkx/SsdvL\nnOQkCsV3AcJfnjarRUJzdtUF6LZWsrE7URMOioysfGU8OtUhN8avnTa3cAtB99GT\nljUfCspzwprFCHG5BNLO00om1qu6wIrB9FMU/xW7VOxdEue/876P/8w2oryZzUqa\nSeTXm62fsjmyPcOKNqYXnw==\n-----END PRIVATE KEY-----\n",
+  "signingPublicKey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr0tyzYAZ5aQ1bb4BAs5i\nfXXcPvqVqODKSqaO/KExLNIrLOQBSXTgPrDoidx0QtsVRr6N70nqqARbBUlOPxd1\nYJsCel0y93cv63gFHIuLUXYsc7thfEyRg+4epaL4jXGu1yfyCGXWIJZ3u2/9oGU+\n0DSxPa18/X0Q/59ayXRbWDPdeTR+XJYzHK0qJOMoX9rkywkevqYU01gS+x3RpmyE\nKvadEE1ZjEjTE2fpITHYd8Q5CxQ7CfOuF3N9/LFOhpthof17jJ0BXy7YPIdHHLOC\nIIB9uELO+UPpBl8mAB7qi3UvuAb9Yl7hEi8gsGUO5mkY4xfPsdQ8MORqOs+Y5WbQ\ngwIDAQAB\n-----END PUBLIC KEY-----\n"
+}

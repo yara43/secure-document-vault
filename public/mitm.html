@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MITM Traffic Demo</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: Segoe UI, system-ui, sans-serif;
+        color: #17202a;
+        background: #eef3f8;
+      }
+      main {
+        width: min(760px, 100%);
+        background: white;
+        border: 1px solid #d8dee8;
+        border-radius: 8px;
+        padding: 28px;
+        box-shadow: 0 18px 50px rgba(16, 24, 40, .12);
+      }
+      h1 { margin: 0 0 10px; }
+      p { color: #667085; line-height: 1.6; }
+      form { display: grid; gap: 14px; margin-top: 18px; }
+      label { display: grid; gap: 7px; font-weight: 800; }
+      input {
+        width: 100%;
+        border: 1px solid #d8dee8;
+        border-radius: 7px;
+        padding: 12px;
+        font: inherit;
+      }
+      button {
+        border: 0;
+        border-radius: 7px;
+        padding: 12px 16px;
+        background: #0b6bcb;
+        color: white;
+        font-weight: 900;
+        cursor: pointer;
+      }
+      pre {
+        white-space: pre-wrap;
+        background: #f8fafc;
+        border: 1px solid #d8dee8;
+        border-radius: 8px;
+        padding: 14px;
+      }
+      .badge {
+        display: inline-block;
+        border-radius: 999px;
+        padding: 5px 10px;
+        background: #e8eef6;
+        font-weight: 900;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge" id="mode">Traffic demo</span>
+      <h1>Wireshark MITM Demonstration</h1>
+      <p>
+        Submit this form while capturing loopback traffic. On HTTP, Wireshark can show the email and password in clear text.
+        On HTTPS, the packet payload is encrypted as TLS application data.
+      </p>
+      <form id="demoForm">
+        <label>Email
+          <input name="email" value="student@example.com">
+        </label>
+        <label>Password
+          <input name="password" value="PlainText@123">
+        </label>
+        <button>Send demo login</button>
+      </form>
+      <h2>Server response</h2>
+      <pre id="result">Waiting...</pre>
+    </main>
+    <script>
+      document.querySelector("#mode").textContent = location.protocol === "https:" ? "HTTPS encrypted demo" : "HTTP plain-text demo";
+      document.querySelector("#demoForm").onsubmit = async (event) => {
+        event.preventDefault();
+        const body = Object.fromEntries(new FormData(event.target).entries());
+        const res = await fetch("/api/mitm-demo/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body),
+        });
+        document.querySelector("#result").textContent = JSON.stringify(await res.json(), null, 2);
+      };
+    </script>
+  </body>
+</html>
